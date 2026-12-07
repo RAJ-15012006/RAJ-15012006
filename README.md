@@ -7,25 +7,23 @@
 
 # Hi 👋, I'm Raj Samrendra Kumar
 
-### AI/ML Engineer | Data Scientist | Agentic AI & Generative AI Developer
+### Machine Learning Engineer | Data Scientist | GenAI & Agentic AI Developer
+
+<img src="https://komarev.com/ghpvc/?username=RAJ-15012006&label=Profile%20Views&color=0e75b6&style=flat"/>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=RAJ-15012006&label=Profile%20Views&color=0e75b6&style=flat"/>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/raj-samrendra-kumar-85770b2ba/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/RAJ-15012006">
-    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://portfolio-one-smoky-63.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=vercel"/>
-  </a>
-  <a href="mailto:rajkumar20053773@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
-  </a>
+<a href="https://www.linkedin.com/in/raj-samrendra-kumar-85770b2ba/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://github.com/RAJ-15012006">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://raj-personal-portfolio.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=netlify"/>
+</a>
+<a href="mailto:rajkumar20053773@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+</a>
 </p>
 
 </div>
@@ -34,112 +32,18 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science Engineering student passionate about building intelligent systems using Machine Learning, Deep Learning, Generative AI, and Agentic AI.
-
-- 🔭 Working on **Agentic AI, LLMs, RAG & Financial Intelligence Systems**
-- 🤖 Interested in **Multi-Agent Systems and AI Automation**
-- 📊 Experienced in Machine Learning, Data Analytics and Predictive Modelling
-- 🌱 Exploring LLM orchestration, Vector Databases, MCP and Cloud AI
-- 👯 Open to AI/ML internships, research and collaborations
-- 💡 Interested in building practical AI products and intelligent agents
+- 🎓 Computer Science Engineering Student (2023–2027)
+- 🤖 Building Machine Learning, Generative AI, RAG & Agentic AI systems.
+- 📊 Interested in Data Science, Predictive Analytics and Financial Intelligence.
+- 🌱 Exploring LLMs, Multi-Agent Systems, MCP and Cloud AI.
+- 💼 Open to AI/ML internships, research and collaborations.
 - 📫 Email: **rajkumar20053773@gmail.com**
 
 ---
 
-## 🚀 Featured Projects
+## 🧠 Technical Skills
 
-### 1. Agentic AI Financial Intelligence Platform
-
-<a href="https://github.com/RAJ-15012006/Stock_Market">
-  <img src="https://img.shields.io/badge/GitHub-View_Project-black?style=for-the-badge&logo=github"/>
-</a>
-<a href="https://stockmarket-rajai.streamlit.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-Open_App-success?style=for-the-badge&logo=streamlit"/>
-</a>
-
-An AI-powered financial intelligence platform using multi-agent orchestration to analyse financial markets.
-
-**Key Features:**
-- Multi-agent architecture with Finance, News, Sentiment, Bull, Bear and Judge agents
-- Financial market data retrieval using Yahoo Finance
-- FinBERT-based financial sentiment analysis
-- XGBoost predictive modelling with SHAP explainability
-- Gaussian Hidden Markov Model for market regime detection
-- Automated financial insights and market analysis
-
-**Tech Stack:** Python, Streamlit, LangChain, FinBERT, XGBoost, SHAP, Gaussian HMM, Yahoo Finance
-
----
-
-### 2. Flowers Knowledge RAG Chatbot
-
-**Tech Stack:** Python, LangChain, Gemini, ChromaDB, Streamlit
-
-A Retrieval-Augmented Generation chatbot designed to answer questions using a specialised flower knowledge base.
-
-**Key Features:**
-- Document ingestion and processing
-- Text chunking and embedding generation
-- Vector similarity search using ChromaDB
-- Context-aware response generation using Gemini
-- Retrieval-Augmented Generation architecture
-
----
-
-## 🧠 Machine Learning & Data Science Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| Stock Market Analysis | Market trends and predictive analysis | Python, ML, Pandas |
-| Diabetes Prediction | ML-based diabetes risk classification | Python, Scikit-learn |
-| Breast Cancer Analysis | Medical classification and predictive modelling | Python, ML |
-| Sentiment Analysis | NLP-based sentiment classification | Python, NLP |
-| COVID-19 Data Analysis | Data analysis and forecasting | Python, Pandas |
-| Cat vs Dog Classification | Image classification using deep learning | CNN, TensorFlow |
-| Object Detection | Real-time object detection | YOLOv8, OpenCV |
-
----
-
-## 📊 Data Analytics & Visualization
-
-### Bangalore Zomato Restaurant Analysis
-
-- Analysed approximately 51K restaurant records.
-- Explored restaurant performance and customer preferences.
-- Developed interactive Power BI dashboards.
-- Identified business insights through data visualization.
-
-**Technologies:** Power BI, Excel, SQL, Python
-
-### COVID-19 Data Analysis
-
-<a href="https://github.com/RAJ-15012006/COVID-19-data-analysis-">
-  <img src="https://img.shields.io/badge/GitHub-View_Project-black?style=for-the-badge&logo=github"/>
-</a>
-
-- Explored COVID-19 datasets.
-- Analysed trends and patterns.
-- Created data visualizations and insights.
-
----
-
-## 🗄️ Database & Backend Projects
-
-### Employee Management System – PostgreSQL
-
-<a href="https://github.com/RAJ-15012006/Google-like-Employee-Project-Management-System-PostgreSQL">
-  <img src="https://img.shields.io/badge/GitHub-View_Project-black?style=for-the-badge&logo=github"/>
-</a>
-
-- Relational database design
-- SQL queries and data management
-- Employee and project management operations
-
----
-
-## 💻 Technical Skills
-
-### Programming Languages
+**Programming Languages**
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
@@ -147,10 +51,9 @@ A Retrieval-Augmented Generation chatbot designed to answer questions using a sp
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript"/>
 </p>
 
-### Machine Learning & Deep Learning
+**AI, Machine Learning & Deep Learning**
 
 <p>
 <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
@@ -158,27 +61,28 @@ A Retrieval-Augmented Generation chatbot designed to answer questions using a sp
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras"/>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv"/>
-<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge"/>
 </p>
 
-### Generative AI & Agentic AI
+**Generative AI, NLP & Agentic AI**
 
 <p>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini"/>
 <img src="https://img.shields.io/badge/RAG-6A1B9A?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface"/>
-<img src="https://img.shields.io/badge/FinBERT-0077B5?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MCP-444444?style=for-the-badge"/>
 </p>
 
-### Data Science & Visualization
+**Data Science & Visualization**
 
 <p>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly"/>
@@ -186,37 +90,126 @@ A Retrieval-Augmented Generation chatbot designed to answer questions using a sp
 <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau"/>
 </p>
 
-### Frameworks, Databases & Cloud
+**Frameworks, Databases & Cloud**
 
 <p>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
 <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask"/>
-<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb"/>
 <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql"/>
-<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure"/>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure"/>
 <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker"/>
 </p>
+
+---
+
+# 🧩 Projects Showcase
+
+## 🤖 Artificial Intelligence & Agentic AI
+
+| Project | Description |
+|---|---|
+| J.A.R.V.I.S. – Agentic AI OS | Voice-controlled AI assistant with 7 specialized agents, biometric authentication and system automation. |
+| AI Financial Intelligence Platform | Multi-agent financial analysis using Yahoo Finance, FinBERT, XGBoost and Gaussian HMM. |
+| AI Learning Assistant – DSA Hint Tutor | RAG-powered AI coding tutor with a five-stage progressive hint system. |
+
+## 🧠 Generative AI & RAG
+
+| Project | Description |
+|---|---|
+| Flowers Knowledge RAG Chatbot | Document-based AI chatbot using LangChain, Hugging Face, ChromaDB and Groq LLM. |
+
+## 📊 Machine Learning & Predictive Analytics
+
+| Project | Description |
+|---|---|
+| Breast Cancer Diagnosis – Neural Network | MLP-based breast cancer classification using Scikit-learn. |
+| Diabetes Risk Prediction | Logistic Regression-based diabetes prediction with statistical preprocessing. |
+| Loan Risk Analysis | Loan dataset preprocessing using Box-Cox, IQR, 3-Sigma and feature engineering. |
+| Advertising Spend Prediction | Multiple Linear Regression for advertising sales prediction. |
+| K-Means Clustering | Unsupervised learning with Elbow Method and Silhouette Score. |
+| Stock Market Analysis & Prediction | Financial market trend analysis and predictive modelling. |
+
+## 👁️ Deep Learning & Computer Vision
+
+| Project | Description |
+|---|---|
+| Cat vs Dog Classification | CNN-based image classification using deep learning. |
+| VGG16 Image Classification | Transfer learning using the VGG16 architecture. |
+| MobileNet Image Classification | Lightweight deep learning image classification. |
+| YOLOv8 Object Detection | Real-time object detection using YOLOv8 and OpenCV. |
+
+## 📝 Natural Language Processing
+
+| Project | Description |
+|---|---|
+| NLP Sentiment Engine | Real-time sentiment classification using NLTK and Transformers. |
+| Sentiment Analysis | Text-based opinion and emotion classification using NLP. |
+
+## 📈 Data Analytics & Business Intelligence
+
+| Project | Description |
+|---|---|
+| COVID-19 Data Analysis & Forecasting | COVID-19 trend analysis, visualization and forecasting using Python. |
+| Bangalore Zomato Restaurant Analysis | Power BI dashboard analysing 51K+ restaurant records, ratings, pricing and customer trends. |
+
+## 🗄️ Database & SQL
+
+| Project | Description |
+|---|---|
+| Employee Management System – PostgreSQL | Relational database design, employee management and SQL operations. |
+
+---
+
+## 💼 Professional Experience
+
+**AI/ML Intern — Rubixe (Remote)**
+
+- Working on predictive modelling and end-to-end Data Science workflows.
+- Customer transaction, earthquake damage and flight price prediction projects.
+
+**Data Science Intern — Genz Educate Wing**
+
+- Exploratory Data Analysis, feature engineering, predictive modelling and BI dashboards.
 
 ---
 
 ## 🏆 Certifications
 
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- Microsoft Certified: Azure AI Fundamentals (AI-900)
-- Microsoft Certified: Power Platform Fundamentals (PL-900)
-- Microsoft Certified: Azure Data Scientist Associate (DP-100)
-- Microsoft Certified: Azure AI Engineer Associate (AI-102)
-- Microsoft Certified: Fabric Data Engineer Associate
-- Oracle Cloud Infrastructure Data Science Professional
-- Oracle Cloud Infrastructure Generative AI Professional
+**Microsoft**
+- Azure Fundamentals – AZ-900
+- Azure AI Fundamentals – AI-900
+- Power Platform Fundamentals – PL-900
+- Azure Data Scientist Associate – DP-100
+- Azure AI Engineer Associate – AI-102
+- Fabric Data Engineer Associate – DP-700
+- Azure AI Apps and Agents Developer Associate – AI-103
+
+**Oracle**
+- OCI Generative AI Professional
+- OCI Data Science Professional
+- OCI AI Foundations
+- OCI Data Platform Foundations Associate
+- Agentic AI Certified Foundations Associate
+
+**NVIDIA**
+- Building RAG Agents with LLMs
+
+**Other Certifications**
+- IABAC Certified Artificial Intelligence Expert
+- IABAC Data Science Foundation
+- NASSCOM Artificial Intelligence Engineer – Gold
+- Deloitte Data Analytics Virtual Experience
+- AWS Solutions Architecture
+- NPTEL Computer Networks & Internet Protocol
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GitHub Insights
 
 <div align="center">
 
@@ -226,20 +219,26 @@ A Retrieval-Augmented Generation chatbot designed to answer questions using a sp
 
 <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=RAJ-15012006&theme=tokyonight&hide_border=true"/>
 
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RAJ-15012006&theme=react-dark"/>
+
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, AI enthusiasts, recruiters and organizations working on innovative AI solutions.
+## 🤝 Connect With Me
 
 <p align="center">
 <a href="https://www.linkedin.com/in/raj-samrendra-kumar-85770b2ba/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-blue?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="https://github.com/RAJ-15012006">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://raj-personal-portfolio.netlify.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=netlify"/>
 </a>
 <a href="mailto:rajkumar20053773@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail"/>
 </a>
 </p>
 
