@@ -1,275 +1,248 @@
+
 <!-- ================= HERO ================= -->
+
+<div align="center">
+
 <img src="https://logicmojo.com/assets/dist/new_pages/images/data-science-intro.gif" width="100%"/>
 
-<h1 align="center">Hi 👋, I'm <span style="color:#4CAF50;">Raj Samrendra Kumar</span></h1>
-<h3 align="center">Machine Learning Engineer | Data Science | GenAI & RAG Enthusiast</h3>
+# Hi 👋, I'm Raj Samrendra Kumar
 
-<img align="right" width="380" src="https://pgmatrix.net/wp-content/uploads/2021/10/home-version-8-banner-image.webp"/>
+### AI/ML Engineer | Data Scientist | Agentic AI & Generative AI Developer
 
-<p align="center">
+<p>
   <img src="https://komarev.com/ghpvc/?username=RAJ-15012006&label=Profile%20Views&color=0e75b6&style=flat"/>
 </p>
+
+<p>
+  <a href="https://www.linkedin.com/in/raj-samrendra-kumar-85770b2ba/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/RAJ-15012006">
+    <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://portfolio-one-smoky-63.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=vercel"/>
+  </a>
+  <a href="mailto:rajkumar20053773@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail"/>
+  </a>
+</p>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
-- 🔭 Building **ML, NLP, GenAI & RAG systems**
-- 🌱 Learning **LLMs, Vector DBs, Cloud AI**
-- 👯 Open to **AI / ML internships & collaborations**
-- 📫 **rajkumar20053773@gmail.com**
-- ⚡ *I turn ideas into production-ready ML systems*
+
+I'm a Computer Science Engineering student passionate about building intelligent systems using Machine Learning, Deep Learning, Generative AI, and Agentic AI.
+
+- 🔭 Working on **Agentic AI, LLMs, RAG & Financial Intelligence Systems**
+- 🤖 Interested in **Multi-Agent Systems and AI Automation**
+- 📊 Experienced in Machine Learning, Data Analytics and Predictive Modelling
+- 🌱 Exploring LLM orchestration, Vector Databases, MCP and Cloud AI
+- 👯 Open to AI/ML internships, research and collaborations
+- 💡 Interested in building practical AI products and intelligent agents
+- 📫 Email: **rajkumar20053773@gmail.com**
 
 ---
 
-## 🤝 Connect with me:
+## 🚀 Featured Projects
 
-<p align="left">
-  <!-- LinkedIn -->
-  <a href="https://www.linkedin.com/in/raj-samrendra-kumar-85770b2ba/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-         height="35" width="45" alt="LinkedIn"/>
-  </a>
+### 1. Agentic AI Financial Intelligence Platform
 
-  <!-- LeetCode -->
-  <a href="https://leetcode.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg"
-         height="35" width="45" alt="LeetCode"/>
-  </a>
+<a href="https://github.com/RAJ-15012006/Stock_Market">
+  <img src="https://img.shields.io/badge/GitHub-View_Project-black?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://stockmarket-rajai.streamlit.app/">
+  <img src="https://img.shields.io/badge/Live_Demo-Open_App-success?style=for-the-badge&logo=streamlit"/>
+</a>
 
-  <!-- Kaggle -->
-  <a href="https://www.kaggle.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg"
-         height="35" width="45" alt="Kaggle"/>
-  </a>
+An AI-powered financial intelligence platform using multi-agent orchestration to analyse financial markets.
 
-  <!-- Portfolio -->
-  <a href="https://portfolio-one-smoky-63.vercel.app/" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg"
-         height="35" width="45" alt="Portfolio"/>
-  </a>
-  
-  </a>
-</p>
+**Key Features:**
+- Multi-agent architecture with Finance, News, Sentiment, Bull, Bear and Judge agents
+- Financial market data retrieval using Yahoo Finance
+- FinBERT-based financial sentiment analysis
+- XGBoost predictive modelling with SHAP explainability
+- Gaussian Hidden Markov Model for market regime detection
+- Automated financial insights and market analysis
 
+**Tech Stack:** Python, Streamlit, LangChain, FinBERT, XGBoost, SHAP, Gaussian HMM, Yahoo Finance
 
 ---
 
+### 2. Flowers Knowledge RAG Chatbot
 
-## 🧠 Core Skills
+**Tech Stack:** Python, LangChain, Gemini, ChromaDB, Streamlit
 
-## 💻 Languages & Programming
+A Retrieval-Augmented Generation chatbot designed to answer questions using a specialised flower knowledge base.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Java-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-</p>
-
----
-
-## 🤖 AI Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NLP-0A66C2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/CNN-Convolutional_Neural_Networks-FF6F00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/ANN-Artificial_Neural_Networks-6A1B9A?style=for-the-badge"/>
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Deep_Learning-FF4081?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Computer_Vision-2E7D32?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/GenAI-4285F4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-000000?style=for-the-badge"/>
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Reinforcement_Learning-009688?style=for-the-badge"/>
-</p>
-
+**Key Features:**
+- Document ingestion and processing
+- Text chunking and embedding generation
+- Vector similarity search using ChromaDB
+- Context-aware response generation using Gemini
+- Retrieval-Augmented Generation architecture
 
 ---
 
-## 🧩 Frameworks & Libraries
+## 🧠 Machine Learning & Data Science Projects
 
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-</p>
+| Project | Description | Technologies |
+|---|---|---|
+| Stock Market Analysis | Market trends and predictive analysis | Python, ML, Pandas |
+| Diabetes Prediction | ML-based diabetes risk classification | Python, Scikit-learn |
+| Breast Cancer Analysis | Medical classification and predictive modelling | Python, ML |
+| Sentiment Analysis | NLP-based sentiment classification | Python, NLP |
+| COVID-19 Data Analysis | Data analysis and forecasting | Python, Pandas |
+| Cat vs Dog Classification | Image classification using deep learning | CNN, TensorFlow |
+| Object Detection | Real-time object detection | YOLOv8, OpenCV |
 
 ---
 
-## 📊 Data Visualization & Cloud
+## 📊 Data Analytics & Visualization
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-  <img src="https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge&logo=d3dotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_Data_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
-</p>
+### Bangalore Zomato Restaurant Analysis
 
----
+- Analysed approximately 51K restaurant records.
+- Explored restaurant performance and customer preferences.
+- Developed interactive Power BI dashboards.
+- Identified business insights through data visualization.
 
-# 🧩 Projects Showcase 
+**Technologies:** Power BI, Excel, SQL, Python
 
+### COVID-19 Data Analysis
 
-## 🔬 Data Science & Machine Learning (IMP PROJECTS)
-
-<table>
-<tr>
-
-<!-- Stock Market Analysis -->
-<td align="center">
-  <img src="https://img.shields.io/badge/Stock_Market_Analysis-ML_&_Data_Science-orange?style=for-the-badge"/>
-  <br/><br/>
-  📄 Market trend & pattern analysis  
-  🎯 Data-driven investment insights
-</td>
-
-<!-- Diabetes Prediction -->
-<td align="center">
-  <img src="https://img.shields.io/badge/Diabetes_Prediction-Prediction-green?style=for-the-badge"/>
-  <br/><br/>
-  📄 ML-based disease prediction  
-  🎯 Early risk identification support
-</td>
-
-</tr>
-
-<tr>
-
-<!-- Breast Cancer Analysis -->
-<td align="center">
-  <img src="https://img.shields.io/badge/Breast_Cancer_Analysis-ML-blue?style=for-the-badge"/>
-  <br/><br/>
-  📄 Medical data classification  
-  🎯 Improved diagnosis accuracy
-</td>
-
-<!-- Sentiment Analysis -->
-<td align="center">
-  <img src="https://img.shields.io/badge/Sentiment_Analysis-AI-purple?style=for-the-badge"/>
-  <br/><br/>
-  📄 NLP-based text sentiment detection  
-  🎯 Opinion & emotion analysis
-</td>
-
-</tr>
-</table>
-
----
-
-## 🤖 GenAI & RAG Projects (🔥 HIGH VALUE)
-
-<table>
-<tr>
-
-<td align="center">
-  🚧 <strong>COMING SOON</strong> 🚧
-</td>
-
-<td align="center">
-  🚧 <strong>COMING SOON</strong> 🚧
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-  🚧 <strong>COMING SOON</strong> 🚧
-</td>
-
-<td align="center">
-  🚧 <strong>COMING SOON</strong> 🚧
-</td>
-
-</tr>
-</table>
-
-
----
-
-## 📊 Data Analysis Projects
-
-<table>
-<tr>
-
-<td align="center">
 <a href="https://github.com/RAJ-15012006/COVID-19-data-analysis-">
-<img src="https://img.shields.io/badge/COVID--19-Data_Analysis-brown?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GitHub-View_Project-black?style=for-the-badge&logo=github"/>
 </a>
-<br/>
-📄 Trend & impact analysis
-</td>
 
-<td align="center">
-  <img src="https://img.shields.io/badge/Bangalore_Restaurant_Zomato_Analysis-Power_BI-orange?style=for-the-badge"/>
-  <br/><br/>
-  📄 Restaurant performance & customer trend analysis  
-  🎯 Actionable business insights using interactive dashboards
-</td>
-
-
-</tr>
-</table>
+- Explored COVID-19 datasets.
+- Analysed trends and patterns.
+- Created data visualizations and insights.
 
 ---
 
-## 🗄️ Database Project
+## 🗄️ Database & Backend Projects
 
-<table>
-<tr>
-<td align="center">
+### Employee Management System – PostgreSQL
+
 <a href="https://github.com/RAJ-15012006/Google-like-Employee-Project-Management-System-PostgreSQL">
-<img src="https://img.shields.io/badge/Employee_Management_System-PostgreSQL-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/GitHub-View_Project-black?style=for-the-badge&logo=github"/>
 </a>
-<br/>
-📄 Relational DB design & queries
-</td>
-</tr>
-</table>
+
+- Relational database design
+- SQL queries and data management
+- Employee and project management operations
 
 ---
 
-## 📈 GitHub Insights
+## 💻 Technical Skills
 
-<p align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RAJ-15012006&theme=tokyonight"/>
+### Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript"/>
 </p>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=RAJ-15012006&show_icons=true&theme=tokyonight"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJ-15012006&layout=compact&theme=tokyonight"/>
+### Machine Learning & Deep Learning
+
+<p>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv"/>
+<img src="https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge"/>
 </p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RAJ-15012006&theme=tokyonight"/>
+### Generative AI & Agentic AI
+
+<p>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain"/>
+<img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini"/>
+<img src="https://img.shields.io/badge/RAG-6A1B9A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface"/>
+<img src="https://img.shields.io/badge/FinBERT-0077B5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-444444?style=for-the-badge"/>
 </p>
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RAJ-15012006&theme=react-dark"/>
+### Data Science & Visualization
+
+<p>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau"/>
+</p>
+
+### Frameworks, Databases & Cloud
+
+<p>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask"/>
+<img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql"/>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql"/>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure"/>
+<img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge&logo=oracle"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git"/>
 </p>
 
 ---
 
-<h3 align="center"> 🚀 “Designing intelligent systems powered by data.”
+## 🏆 Certifications
+
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- Microsoft Certified: Azure AI Fundamentals (AI-900)
+- Microsoft Certified: Power Platform Fundamentals (PL-900)
+- Microsoft Certified: Azure Data Scientist Associate (DP-100)
+- Microsoft Certified: Azure AI Engineer Associate (AI-102)
+- Microsoft Certified: Fabric Data Engineer Associate
+- Oracle Cloud Infrastructure Data Science Professional
+- Oracle Cloud Infrastructure Generative AI Professional
+
+---
+
+## 📈 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=RAJ-15012006&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RAJ-15012006&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=RAJ-15012006&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with developers, AI enthusiasts, recruiters and organizations working on innovative AI solutions.
+
+<p align="center">
+<a href="https://www.linkedin.com/in/raj-samrendra-kumar-85770b2ba/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+<a href="mailto:rajkumar20053773@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail"/>
+</a>
+</p>
+
+<h3 align="center">
+🚀 Building intelligent systems. Turning data into decisions.
 </h3>
